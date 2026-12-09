@@ -294,14 +294,14 @@ Build incrementally so the starter kit is usable immediately after Phase 1 and n
 - **Exit criterion:** Tier 3 and Tier 4 full-stack SaaS projects have complete backend, authz, DB, debugging, and release guardrails.
 
 ### Phase 4: Ergonomics, Documentation & Cross-File Audit
-- [ ] Write comprehensive `README.md` covering:
+- [x] Write comprehensive `README.md` covering:
   - Philosophy & when to use which tier (Tier 1–4 table)
   - Quickstart: how to initialize a new project (GitHub Template, copy commands, or optional script)
   - End-to-end project lifecycle walkthrough (Discovery → Docs → Design System → Playground → Vertical Slices → Release)
   - Portfolio Piece 1 guide (5-part showcase + honest before/after AI proof)
   - How to evolve the starter kit from real-project evidence
-- [ ] Create optional `scripts/copy-to-project.ps1` (supports `-Target <path> -Tier <1|2|3|4>` so initializing a new project on Windows takes one command).
-- [ ] Run a consistency & quality audit across the entire repo:
+- [x] Create optional `scripts/copy-to-project.ps1` (supports `-Target <path> -Tier <1|2|3|4>` so initializing a new project on Windows takes one command).
+- [x] Run a consistency & quality audit across the entire repo:
   - Verify `templates/AGENTS.md` is ≤ 150 lines.
   - Verify zero broken internal file references across `README.md`, `prompts/`, `templates/`, and `checklists/`.
   - Verify zero duplicated or contradicting rules across files.
@@ -309,8 +309,7 @@ Build incrementally so the starter kit is usable immediately after Phase 1 and n
 - **Exit criterion:** Every file is cohesive, accurate, linked properly, and verified.
 
 ### Phase 5: Commit & Push to GitHub
-- [ ] Stage and review `git status` and `git diff`.
-- [ ] Create initial commit: `feat: initialize AI-native design engineer starter kit (v0.1.0)`.
+- [x] Stage and review `git status` and `git diff` (committed incrementally at every milestone: Phases 0–4).
 - [ ] Create GitHub repository (`deseng-starter`)—recommended as a **GitHub Template Repository** (Settings → *Template repository*) so new projects can also click **"Use this template"** or clone/copy directly.
 - [ ] Push `main` and tag `v0.1.0`:
   ```powershell
