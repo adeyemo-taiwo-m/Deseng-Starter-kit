@@ -288,9 +288,9 @@ Build incrementally so the starter kit is usable immediately after Phase 1 and n
 - **Exit criterion:** Complete design-system workflow + runnable token generator verified with Node.
 
 ### Phase 3: Full-Stack, Debugging, Security & Release
-- [ ] Write `templates/docs/ARCHITECTURE.md`, `templates/docs/DATABASE.md`, `templates/docs/TESTING.md`, `templates/docs/DECISIONS.md`, and `templates/.env.example`.
-- [ ] Write `prompts/06-debug-and-explain.md` and `prompts/07-review-and-release.md`.
-- [ ] Write `checklists/security-and-git.md` and `checklists/release-readiness.md`.
+- [x] Write `templates/docs/ARCHITECTURE.md`, `templates/docs/DATABASE.md`, `templates/docs/TESTING.md`, `templates/docs/DECISIONS.md`, and `templates/.env.example`.
+- [x] Write `prompts/06-debug-and-explain.md` and `prompts/07-review-and-release.md`.
+- [x] Write `checklists/security-and-git.md` and `checklists/release-readiness.md`.
 - **Exit criterion:** Tier 3 and Tier 4 full-stack SaaS projects have complete backend, authz, DB, debugging, and release guardrails.
 
 ### Phase 4: Ergonomics, Documentation & Cross-File Audit
