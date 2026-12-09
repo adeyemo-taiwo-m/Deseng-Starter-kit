@@ -273,10 +273,10 @@ Build incrementally so the starter kit is usable immediately after Phase 1 and n
 - **Exit criterion:** Clean Git repo with folder skeleton and clear conventions.
 
 ### Phase 1: Minimum Viable Starter Kit (Immediate Value)
-- [ ] Write `templates/AGENTS.md` (verify ≤ 150 lines) and `templates/CLAUDE.md`.
-- [ ] Write `templates/docs/PRODUCT.md` and `templates/docs/PLAN.md`.
-- [ ] Write `prompts/01-project-discovery.md`, `prompts/02-docs-generator.md`, and `prompts/05-feature-builder.md`.
-- [ ] Write `checklists/feature-acceptance.md`.
+- [x] Write `templates/AGENTS.md` (verify ≤ 150 lines) and `templates/CLAUDE.md`.
+- [x] Write `templates/docs/PRODUCT.md` and `templates/docs/PLAN.md`.
+- [x] Write `prompts/01-project-discovery.md`, `prompts/02-docs-generator.md`, and `prompts/05-feature-builder.md`.
+- [x] Write `checklists/feature-acceptance.md`.
 - **Exit criterion:** You can copy Phase 1 files into a fresh repo and immediately run Discovery → Docs → Vertical-Slice Feature Builder.
 
 ### Phase 2: Design System & Accessibility Foundations
