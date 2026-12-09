@@ -1,6 +1,8 @@
 # `deseng-starter` — AI-Native Design Engineer Starter Kit
 
 > **Stop prompting harder in chat; engineer the repository so AI coding agents build correctly by default.**
+>
+> **New here or starting a project?** Read the full step-by-step playbook in [**USAGE.md**](./USAGE.md).
 
 `deseng-starter` is a reusable **context-engineering starter kit** containing workflow prompts, concise documentation templates, machine-readable design token foundations, and verification checklists. Copy the tier-matched files into any new web project, customize them through discovery, and build vertical slices reliably from Figma to production.
 
@@ -19,6 +21,7 @@ Never copy one product's database rules, credit model, or brand colors blindly i
 
 | Folder / File | Purpose |
 | :--- | :--- |
+| [`USAGE.md`](./USAGE.md) | Complete step-by-step playbook for starting a new project, onboarding an existing repo, daily prompts, and troubleshooting |
 | [`prompts/`](./prompts/) | 7 reusable workflow prompts (Discovery → Docs → Design System → Components/Playground → Feature Builder → Debug → Release Review) |
 | [`templates/`](./templates/) | Copy-ready `AGENTS.md` (≤ 150 lines), `CLAUDE.md`, `.env.example`, and `docs/*.md` templates |
 | [`design-system/`](./design-system/) | 3-tier CSS token starter (`tokens.starter.css`), W3C DTCG JSON example, optional Node token builder, Figma-to-code workflow, and 10–12 core primitive specs |
