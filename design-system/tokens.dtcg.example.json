@@ -1,0 +1,51 @@
+{
+  "$description": "Illustrative W3C DTCG-style design token export for deseng-starter. Customize or replace with your Figma Variables export.",
+  "color": {
+    "primitive": {
+      "neutral": {
+        "0": { "$type": "color", "$value": "#ffffff" },
+        "50": { "$type": "color", "$value": "#fafafa" },
+        "200": { "$type": "color", "$value": "#e4e4e7" },
+        "600": { "$type": "color", "$value": "#52525b" },
+        "800": { "$type": "color", "$value": "#27272a" },
+        "900": { "$type": "color", "$value": "#18181b" },
+        "950": { "$type": "color", "$value": "#09090b" }
+      },
+      "accent": {
+        "400": { "$type": "color", "$value": "#818cf8" },
+        "500": { "$type": "color", "$value": "#4f46e5" },
+        "600": { "$type": "color", "$value": "#4338ca" }
+      }
+    },
+    "semantic": {
+      "light": {
+        "bg-canvas": { "$type": "color", "$value": "{color.primitive.neutral.0}" },
+        "bg-surface": { "$type": "color", "$value": "{color.primitive.neutral.50}" },
+        "text-primary": { "$type": "color", "$value": "{color.primitive.neutral.950}" },
+        "text-muted": { "$type": "color", "$value": "{color.primitive.neutral.600}" },
+        "border-subtle": { "$type": "color", "$value": "{color.primitive.neutral.200}" },
+        "border-focus": { "$type": "color", "$value": "{color.primitive.accent.600}" },
+        "action-primary": { "$type": "color", "$value": "{color.primitive.accent.600}" }
+      },
+      "dark": {
+        "bg-canvas": { "$type": "color", "$value": "{color.primitive.neutral.950}" },
+        "bg-surface": { "$type": "color", "$value": "{color.primitive.neutral.900}" },
+        "text-primary": { "$type": "color", "$value": "{color.primitive.neutral.50}" },
+        "text-muted": { "$type": "color", "$value": "#a1a1aa" },
+        "border-subtle": { "$type": "color", "$value": "{color.primitive.neutral.800}" },
+        "border-focus": { "$type": "color", "$value": "{color.primitive.accent.400}" },
+        "action-primary": { "$type": "color", "$value": "{color.primitive.accent.500}" }
+      }
+    }
+  },
+  "dimension": {
+    "space-4": { "$type": "dimension", "$value": "16px" },
+    "space-6": { "$type": "dimension", "$value": "24px" },
+    "radius-control": { "$type": "dimension", "$value": "8px" },
+    "radius-card": { "$type": "dimension", "$value": "12px" }
+  },
+  "duration": {
+    "motion-duration-fast": { "$type": "duration", "$value": "120ms" },
+    "motion-duration-standard": { "$type": "duration", "$value": "200ms" }
+  }
+}

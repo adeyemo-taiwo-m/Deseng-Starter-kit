@@ -280,11 +280,11 @@ Build incrementally so the starter kit is usable immediately after Phase 1 and n
 - **Exit criterion:** You can copy Phase 1 files into a fresh repo and immediately run Discovery → Docs → Vertical-Slice Feature Builder.
 
 ### Phase 2: Design System & Accessibility Foundations
-- [ ] Write `templates/docs/DESIGN.md`, `templates/docs/TOKENS.md`, and `templates/docs/COMPONENTS.md`.
-- [ ] Write `prompts/03-design-system-builder.md` and `prompts/04-component-playground-builder.md`.
-- [ ] Write `design-system/tokens.starter.css`, `design-system/tokens.dtcg.example.json`, `design-system/build-tokens.example.mjs`, `design-system/figma-to-code-workflow.md`, and `design-system/core-components-spec.md`.
-- [ ] Write `checklists/accessibility-qa.md` and `checklists/visual-qa.md`.
-- [ ] Run `node design-system/build-tokens.example.mjs` in dry-run/test mode to confirm the example token generator runs cleanly without errors.
+- [x] Write `templates/docs/DESIGN.md`, `templates/docs/TOKENS.md`, and `templates/docs/COMPONENTS.md`.
+- [x] Write `prompts/03-design-system-builder.md` and `prompts/04-component-playground-builder.md`.
+- [x] Write `design-system/tokens.starter.css`, `design-system/tokens.dtcg.example.json`, `design-system/build-tokens.example.mjs`, `design-system/figma-to-code-workflow.md`, and `design-system/core-components-spec.md`.
+- [x] Write `checklists/accessibility-qa.md` and `checklists/visual-qa.md`.
+- [x] Run `node design-system/build-tokens.example.mjs` in dry-run/test mode to confirm the example token generator runs cleanly without errors.
 - **Exit criterion:** Complete design-system workflow + runnable token generator verified with Node.
 
 ### Phase 3: Full-Stack, Debugging, Security & Release

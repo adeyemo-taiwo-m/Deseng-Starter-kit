@@ -1,0 +1,191 @@
+/* ==========================================================================
+   deseng-starter — Machine-Readable 3-Tier Design Token Starter
+   Copy into your project as `src/styles/tokens.css` and customize primitives
+   + semantic aliases for your product.
+
+   NOTE ON TAILWIND VERSIONS:
+   - Tailwind CSS v4: Keep the `@theme inline` block below in your main CSS
+     entry (after `@import "tailwindcss";`) so utilities like `bg-surface`,
+     `text-muted`, `border-subtle`, and `rounded-control` follow theme switches.
+   - Tailwind CSS v3: Remove `@theme inline` and map these CSS variables inside
+     `tailwind.config.ts` (`theme.extend.colors`, `borderRadius`, etc.) instead.
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     TIER 1: PRIMITIVES (What raw values exist)
+     ------------------------------------------------------------------------ */
+  --neutral-0: #ffffff;
+  --neutral-50: #fafafa;
+  --neutral-100: #f4f4f5;
+  --neutral-200: #e4e4e7;
+  --neutral-300: #d4d4d8;
+  --neutral-500: #71717a;
+  --neutral-600: #52525b;
+  --neutral-700: #3f3f46;
+  --neutral-800: #27272a;
+  --neutral-900: #18181b;
+  --neutral-950: #09090b;
+
+  --accent-400: #818cf8;
+  --accent-500: #4f46e5;
+  --accent-600: #4338ca;
+  --accent-700: #3730a3;
+
+  --green-50: #f0fdf4;
+  --green-700: #15803d;
+  --green-950: #052e16;
+  --green-300: #86efac;
+
+  --amber-50: #fffbeb;
+  --amber-700: #b45309;
+  --amber-950: #451a03;
+  --amber-300: #fcd34d;
+
+  --red-50: #fef2f2;
+  --red-600: #dc2626;
+  --red-700: #b91c1c;
+  --red-950: #450a0a;
+  --red-300: #fca5a5;
+
+  /* 4px Spacing Scale */
+  --space-1: 0.25rem; /* 4px */
+  --space-2: 0.5rem;  /* 8px */
+  --space-3: 0.75rem; /* 12px */
+  --space-4: 1rem;    /* 16px */
+  --space-5: 1.25rem; /* 20px */
+  --space-6: 1.5rem;  /* 24px */
+  --space-8: 2rem;    /* 32px */
+  --space-12: 3rem;   /* 48px */
+
+  /* Radii */
+  --radius-control: 0.5rem; /* 8px */
+  --radius-card: 0.75rem;   /* 12px */
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --motion-duration-fast: 120ms;
+  --motion-duration-standard: 200ms;
+  --motion-duration-slow: 300ms;
+  --motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Elevation Shadows (Light Mode Only — Dark uses luminance + hairlines) */
+  --shadow-elevated: 0 4px 16px -2px rgb(9 9 11 / 0.08),
+    0 2px 6px -2px rgb(9 9 11 / 0.05);
+
+  /* ------------------------------------------------------------------------
+     TIER 2: SEMANTIC TOKENS — LIGHT THEME (Default)
+     ------------------------------------------------------------------------ */
+  --bg-canvas: var(--neutral-0);
+  --bg-surface: var(--neutral-50);
+  --bg-elevated: var(--neutral-0);
+  --bg-subtle: var(--neutral-100);
+
+  --text-primary: var(--neutral-950);
+  --text-secondary: var(--neutral-700);
+  --text-muted: var(--neutral-600); /* >= 4.5:1 on --bg-canvas and --bg-surface */
+  --text-on-action: var(--neutral-0);
+
+  --border-subtle: var(--neutral-200);
+  --border-default: var(--neutral-300);
+  --border-focus: var(--accent-600);
+
+  --action-primary: var(--accent-600);
+  --action-primary-hover: var(--accent-700);
+  --action-danger: var(--red-600);
+  --action-danger-hover: var(--red-700);
+
+  --status-success-bg: var(--green-50);
+  --status-success-fg: var(--green-700);
+  --status-warning-bg: var(--amber-50);
+  --status-warning-fg: var(--amber-700);
+  --status-error-bg: var(--red-50);
+  --status-error-fg: var(--red-700);
+}
+
+/* ==========================================================================
+   TIER 2: SEMANTIC TOKENS — DARK THEME
+   ========================================================================== */
+[data-theme="dark"] {
+  --bg-canvas: var(--neutral-950);
+  --bg-surface: var(--neutral-900);
+  --bg-elevated: #202024;
+  --bg-subtle: var(--neutral-800);
+
+  --text-primary: var(--neutral-50);
+  --text-secondary: #d4d4d8;
+  --text-muted: #a1a1aa; /* >= 4.5:1 on --bg-canvas (#09090b) and --bg-surface (#18181b) */
+  --text-on-action: var(--neutral-0);
+
+  --border-subtle: var(--neutral-800);
+  --border-default: var(--neutral-700);
+  --border-focus: var(--accent-400);
+
+  --action-primary: var(--accent-500);
+  --action-primary-hover: var(--accent-600);
+  --action-danger: var(--red-600);
+  --action-danger-hover: var(--red-700);
+
+  --status-success-bg: var(--green-950);
+  --status-success-fg: var(--green-300);
+  --status-warning-bg: var(--amber-950);
+  --status-warning-fg: var(--amber-300);
+  --status-error-bg: var(--red-950);
+  --status-error-fg: var(--red-300);
+
+  /* Dark mode relies on luminance steps + hairline borders, not heavy shadows */
+  --shadow-elevated: 0 0 0 1px var(--border-subtle);
+}
+
+/* ==========================================================================
+   SHARED ACCESSIBILITY UTILITIES
+   ========================================================================== */
+.focus-ring:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Prefer explicit per-component reduced-motion handling so meaningful state
+   transitions (e.g., opacity fades or progress bars) stay understandable.
+   Example helper class for animated overlays: */
+@media (prefers-reduced-motion: reduce) {
+  .motion-safe-overlay {
+    transition-duration: 1ms;
+    animation-duration: 1ms;
+    transform: none;
+  }
+}
+
+/* ==========================================================================
+   TAILWIND CSS v4 BRIDGE (Uncomment in your Tailwind v4 global stylesheet)
+   ==========================================================================
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-elevated: var(--bg-elevated);
+  --color-subtle: var(--bg-subtle);
+
+  --color-primary: var(--text-primary);
+  --color-secondary: var(--text-secondary);
+  --color-muted: var(--text-muted);
+  --color-on-action: var(--text-on-action);
+
+  --color-border-subtle: var(--border-subtle);
+  --color-border-default: var(--border-default);
+  --color-border-focus: var(--border-focus);
+
+  --color-action-primary: var(--action-primary);
+  --color-action-primary-hover: var(--action-primary-hover);
+  --color-action-danger: var(--action-danger);
+
+  --radius-control: var(--radius-control);
+  --radius-card: var(--radius-card);
+  --radius-pill: var(--radius-pill);
+}
+========================================================================== */
